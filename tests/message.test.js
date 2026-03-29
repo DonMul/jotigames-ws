@@ -44,7 +44,7 @@ test('createAck/createError/createEvent return expected envelope shape', () => {
 
   const event = createEvent('team.location.updated', { teamId: 't1' }, 'game:g1:admins');
   assert.equal(event.type, 'event');
-  assert.equal(event.command, 'team.location.updated');
+  assert.equal(event.event, 'team.location.updated');
   assert.equal(event.channel, 'game:g1:admins');
   assert.deepEqual(event.payload, { teamId: 't1' });
 });

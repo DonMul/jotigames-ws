@@ -2,6 +2,14 @@
 
 This WS server is transport-only (pub/sub). All business logic lives in the backend API.
 
+## Documentation Note
+
+Use repository-root `docs/` as canonical cross-system documentation.
+
+- Architecture and realtime model: `docs/architecture/`
+- WS event catalog: `docs/ws/events-reference.md`
+- Game flow and pages: `docs/games/index.md`
+
 Endpoint convention:
 
 - Websocket URL runs on the same domain with `/ws/` suffix.
